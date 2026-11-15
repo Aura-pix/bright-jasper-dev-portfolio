@@ -8,7 +8,6 @@ export default function Home() {
   return (
     <>
       <section>
-        <p className="eyebrow">Bright Jasper</p>
         <h1>Software engineer with 3 years of building full-stack web apps.</h1>
         <p className="lead">
           I work in Next.js, Node.js, TypeScript, Python and PostgreSQL.
