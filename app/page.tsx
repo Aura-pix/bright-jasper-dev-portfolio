@@ -17,8 +17,8 @@ export default function Home() {
         </p>
         <p className="muted">
           Third-year Computer Science student at Federal University of
-          Technology Minna (FUTMinna). Open to junior and mid-level software, AI
-          and Web3 roles, remote.
+          Technology Minna (FUTMinna). Open to mid-level software, AI and Web3
+          roles, remote.
         </p>
         <div className="btns">
           <Link href="/projects" className="btn">
